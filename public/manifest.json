@@ -1,6 +1,6 @@
 {
-  "name": "TaskFlow",
-  "short_name": "TaskFlow",
+  "name": "FlowList",
+  "short_name": "FlowList",
   "description": "مدیریت تسک‌ها و برنامه‌ریزی روزانه",
   "start_url": "/",
   "display": "standalone",
