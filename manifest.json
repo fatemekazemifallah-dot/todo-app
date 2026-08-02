@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "flowlist",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "flowlist",
+  "start_url": "/",
+  "theme_color": "#572963",
+  "id": "flowlist",
+  "description": "manager for works"
+}
